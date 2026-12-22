@@ -11,7 +11,7 @@ h2 { margin: 36px 0 8px; font-size: 21px; color: var(--gold); }
 h3 { margin: 20px 0 4px; font-size: 17px; }
 p, ul { margin: 0 0 12px; }
 ul { padding-left: 22px; }
-a { color: var(--gold); }
+a { color: var(--gold); overflow-wrap: anywhere; }
 a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 24px 0; }
 .shots img { width: 100%; height: auto; display: block; border: 3px solid var(--edge); }
